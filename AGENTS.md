@@ -20,7 +20,7 @@ Real-time snow cover viewer for mountain ranges (starting with Sierra Nevada, Sp
 - **Stats per basin** — % coverage and trend (this year vs. multi-year average) per hydrographic sub-basin.
 - **Snow routes** — classic ski touring / snowshoe routes intersected with the active layer to show which segments are skiable.
 
-Read [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md) and [ROADMAP.md](ROADMAP.md) for full context.
+Read [README.md](README.md), [ONTOLOGY.md](ONTOLOGY.md) and [ROADMAP.md](ROADMAP.md) for full context.
 
 ## Critical rules
 
@@ -47,7 +47,7 @@ These are non-negotiable:
 
 ```
 NivoSense/
-├── README.md, ARCHITECTURE.md, ROADMAP.md, development_strategy.md
+├── README.md, ONTOLOGY.md, ROADMAP.md, development_strategy.md
 ├── AGENTS.md, CLAUDE.md            ← agent guidance (this file + Claude-specific)
 ├── backend/
 │   ├── main.py                     FastAPI: /health, /layers
@@ -109,7 +109,7 @@ static/sierra-nevada/
   basins/{id}/series.json                       pre-computed coverage time series per basin
 ```
 
-Pipeline ingests from CDSE / HRWSI **at build time**, never at runtime. Backend serves tiles via `rio-tiler` (or, as a fallback, frontend uses TiTiler's public endpoint or pre-rendered tiles from the bucket). See [ARCHITECTURE.md](ARCHITECTURE.md) and [ml/README.md](ml/README.md).
+Pipeline ingests from CDSE / HRWSI **at build time**, never at runtime. Backend serves tiles via `rio-tiler` (or, as a fallback, frontend uses TiTiler's public endpoint or pre-rendered tiles from the bucket). See [ONTOLOGY.md](ONTOLOGY.md) and [ml/README.md](ml/README.md).
 
 ## Time / horizon model
 
@@ -198,7 +198,7 @@ See [deploy/SETUP.md](deploy/SETUP.md). The repo is set up for Cloud Run "deploy
 ## Pointers
 
 - [README.md](README.md) — public-facing project description.
-- [ARCHITECTURE.md](ARCHITECTURE.md) — full technical design + API contract + ML contract.
+- [ONTOLOGY.md](ONTOLOGY.md): full technical design + API contract + ML contract.
 - [ROADMAP.md](ROADMAP.md) — weekend timeline and per-person tasks.
 - [development_strategy.md](development_strategy.md) — original Spanish-language brief from project kickoff.
 - [deploy/SETUP.md](deploy/SETUP.md) — GCP setup commands.
